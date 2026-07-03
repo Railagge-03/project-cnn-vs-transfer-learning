@@ -1,0 +1,2 @@
+dataset Cats vs Dogs : https://drive.google.com/drive/folders/1jABRF1hB6zgfyqZcXkD-t6wfQc2xnt7C?hl=ID
+dataset CIFAR-10 : https://www.kaggle.com/c/cifar-10
